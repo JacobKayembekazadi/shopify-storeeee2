@@ -55,7 +55,7 @@
         "primary_button_text": "Shop Goal Packs",
         "primary_button_link": "shopify://products/creatine-monohydrate-5",
         "secondary_button_text": "Take 60s Quiz",
-        "secondary_button_link": "#quiz",
+        "secondary_button_link": "shopify://products/creatine-monohydrate-5",
         "card_title": "Shred Program • Week 6",
         "card_stat1": "+4.2kg strength",
         "card_stat2": "-5.3kg fat",
