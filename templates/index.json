@@ -117,10 +117,30 @@
             "goal": "Fat Loss • Energy • Recovery",
             "rating": "4.9"
           }
+        },
+        "product_ddaeKD": {
+          "type": "product",
+          "settings": {
+            "product": "creatine-monohydrate-5",
+            "badge": "Best Seller",
+            "goal": "Fat Loss • Energy • Recovery",
+            "rating": "4.9"
+          }
+        },
+        "product_B39Jtx": {
+          "type": "product",
+          "settings": {
+            "product": "nitric-shock-pre-workout-powder-fruit-punch",
+            "badge": "Best Seller",
+            "goal": "Fat Loss • Energy • Recovery",
+            "rating": "4.9"
+          }
         }
       },
       "block_order": [
-        "product_3q6n9L"
+        "product_3q6n9L",
+        "product_ddaeKD",
+        "product_B39Jtx"
       ],
       "settings": {
         "eyebrow": "Goal Packs",
